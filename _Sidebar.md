@@ -1,1 +1,2 @@
-[Week 1](week-1)
+[Home](/)
+[Week 1](/week-1)
